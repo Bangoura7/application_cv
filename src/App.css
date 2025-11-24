@@ -1,0 +1,479 @@
+/* App.css - Design professionnel moderne */
+
+.app-container {
+  min-height: 100vh;
+  background: #f5f5f5;
+  padding: 2rem 1rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.app-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.app-header h1 {
+  color: #1a1a1a;
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin: 0;
+  letter-spacing: -0.5px;
+}
+
+.main-content {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 2rem;
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+.form-section {
+  background: white;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  border: 1px solid #e8e8e8;
+  height: fit-content;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.preview-section {
+  background: white;
+  border-radius: 12px;
+  padding: 3rem 2rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  border: 1px solid #e8e8e8;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+/* Scrollbar personnalisé */
+.form-section::-webkit-scrollbar,
+.preview-section::-webkit-scrollbar {
+  width: 8px;
+}
+
+.form-section::-webkit-scrollbar-track,
+.preview-section::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.form-section::-webkit-scrollbar-thumb,
+.preview-section::-webkit-scrollbar-thumb {
+  background: #ddd;
+  border-radius: 4px;
+}
+
+.form-section::-webkit-scrollbar-thumb:hover,
+.preview-section::-webkit-scrollbar-thumb:hover {
+  background: #999;
+}
+
+/* Sections */
+.cv-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.section,
+.generalinfo-section,
+.education-section,
+.experience-section {
+  margin-bottom: 2rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.section:last-child,
+.generalinfo-section:last-child,
+.education-section:last-child,
+.experience-section:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+/* Headers avec boutons Edit */
+.section h2,
+.generalinfo-section h2,
+.education-section h2,
+.experience-section h2,
+.generalinfo-header h2,
+.education-header h2,
+.experience-header h2 {
+  color: #1a1a1a;
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin: 0 0 1rem 0;
+  padding: 0;
+  border: none;
+}
+
+.generalinfo-header,
+.education-header,
+.experience-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.generalinfo-header h2,
+.education-header h2,
+.experience-header h2 {
+  margin: 0;
+}
+
+/* Formulaire */
+.form-group {
+  margin-bottom: 1.2rem;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: #333;
+  font-size: 0.95rem;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-family: inherit;
+  transition: all 0.3s ease;
+  background: #fafafa;
+  color: #000;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #667eea;
+  background: white;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+/* Entrées */
+.entry,
+.education-entry-edit,
+.experience-entry-edit {
+  background: #f8f9fa;
+  padding: 1.2rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  border: 1px solid #e8e8e8;
+}
+
+/* Boutons */
+.btn-add,
+.btn-delete,
+.btn-edit,
+.btn-submit {
+  padding: 0.65rem 1.2rem;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.btn-add {
+  background: #667eea;
+  color: white;
+  width: 100%;
+  justify-content: center;
+}
+
+.btn-add:hover {
+  background: #5568d3;
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+  transform: translateY(-1px);
+}
+
+.btn-delete {
+  background: #fee;
+  color: #dc2626;
+  padding: 0.5rem 1rem;
+  font-size: 0.85rem;
+  width: auto;
+}
+
+.btn-delete:hover {
+  background: #fdd;
+  color: #b91c1c;
+}
+
+.btn-edit {
+  background: #e0f7fa;
+  color: #0097a7;
+  padding: 0.5rem 1rem;
+  font-size: 0.85rem;
+  width: auto;
+}
+
+.btn-edit:hover {
+  background: #b3e5fc;
+  color: #006064;
+}
+
+.btn-submit {
+  background: #667eea;
+  color: white;
+  width: 100%;
+  justify-content: center;
+  margin-top: 0.5rem;
+}
+
+.btn-submit:hover {
+  background: #5568d3;
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+  transform: translateY(-1px);
+}
+
+/* Groupes de boutons */
+.button-group,
+.education-button-group,
+.experience-button-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+/* Mode affichage */
+.display-mode,
+.generalinfo-display,
+.education-display,
+.experience-display {
+  background: #f8f9fa;
+  padding: 1.2rem;
+  border-radius: 8px;
+  border: 1px solid #e8e8e8;
+}
+
+.display-mode p,
+.generalinfo-display p,
+.education-display p,
+.experience-display p {
+  margin-bottom: 0.8rem;
+  color: #333;
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
+
+.display-mode strong,
+.generalinfo-display strong,
+.education-display strong,
+.experience-display strong {
+  color: #667eea;
+  font-weight: 600;
+}
+
+.display-entry,
+.education-entry-display,
+.experience-entry-display {
+  background: white;
+  padding: 1rem;
+  margin-bottom: 0.8rem;
+  border-radius: 6px;
+  border: 1px solid #e8e8e8;
+}
+
+.display-entry p:last-child,
+.education-entry-display p:last-child,
+.experience-entry-display p:last-child {
+  margin-bottom: 0;
+}
+
+.empty-message,
+.generalinfo-empty,
+.education-empty,
+.experience-empty {
+  color: #999;
+  font-style: italic;
+  padding: 1rem;
+  text-align: center;
+}
+
+/* CV Preview */
+.cv-preview {
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.cv-header {
+  margin-bottom: 2.5rem;
+  padding-bottom: 2rem;
+  border-bottom: 2px solid #e8e8e8;
+}
+
+.cv-header-content {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.cv-profile-photo {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #667eea;
+  flex-shrink: 0;
+}
+
+.cv-header-text h1 {
+  font-size: 2.2rem;
+  color: #1a1a1a;
+  margin: 0 0 0.5rem 0;
+  font-weight: 700;
+}
+
+.cv-contact-info {
+  color: #666;
+  font-size: 0.95rem;
+  margin: 0;
+}
+
+.cv-section {
+  margin-bottom: 2rem;
+}
+
+.cv-section h2 {
+  font-size: 1.2rem;
+  color: #1a1a1a;
+  margin-bottom: 1rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 2px solid #667eea;
+  font-weight: 600;
+}
+
+.cv-entry {
+  margin-bottom: 1.2rem;
+}
+
+.cv-entry-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  margin-bottom: 0.5rem;
+  gap: 1rem;
+}
+
+.cv-entry h3 {
+  font-size: 1.05rem;
+  color: #1a1a1a;
+  font-weight: 600;
+  margin: 0;
+}
+
+.cv-entry .cv-company {
+  color: #667eea;
+  font-weight: 600;
+  font-size: 0.95rem;
+  margin-bottom: 0.5rem;
+}
+
+.cv-entry .cv-dates {
+  color: #999;
+  font-size: 0.9rem;
+  white-space: nowrap;
+}
+
+.cv-entry .cv-description {
+  color: #555;
+  line-height: 1.6;
+  font-size: 0.9rem;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+
+.cv-level {
+  background: #667eea;
+  color: white;
+  padding: 0.25rem 0.75rem;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.cv-hobbies-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.cv-hobby-tag {
+  background: #667eea;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+  .main-content {
+    grid-template-columns: 1fr;
+  }
+
+  .form-section,
+  .preview-section {
+    max-height: none;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .app-container {
+    padding: 1rem 0.5rem;
+  }
+
+  .app-header h1 {
+    font-size: 1.8rem;
+  }
+
+  .form-section,
+  .preview-section {
+    padding: 1.5rem;
+    border-radius: 8px;
+  }
+
+  .cv-header-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .cv-profile-photo {
+    width: 100px;
+    height: 100px;
+  }
+
+  .cv-entry-header {
+    flex-direction: column;
+  }
+
+  .cv-entry .cv-dates {
+    white-space: normal;
+  }
+}
